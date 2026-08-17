@@ -137,9 +137,10 @@ h2{font-size:clamp(1.4rem,5vw,1.95rem);font-weight:600;margin-bottom:8px}
 .vidhead p{font-size:.9rem;color:#C6D2CA}
 .vidwrap.second{margin-bottom:22px}
 .vidwrap.second .shotwrap{border-bottom:1px solid #33503E;border-top:0}
-.vidwrap.second .shot{width:100%;height:150px;object-fit:cover;object-position:top center;display:block}
-@media(min-width:700px){.vidwrap.second .shot{height:210px}}
-.vidwrap.second .shotwrap::after{background:linear-gradient(transparent,rgba(20,38,29,.9))}
+.vidwrap.second .expand{bottom:12px}
+.vidwrap.second .shot{width:100%;height:auto;display:block}
+
+.vidwrap.second .shotwrap::after{display:none}
 .vidbox{position:relative;line-height:0;border-top:1px solid #33503E}
 .vidbox video{width:100%;display:block}
 .vlabel{position:absolute;top:9px;font-family:"IBM Plex Mono",monospace;font-size:.6rem;letter-spacing:.1em;
@@ -148,7 +149,7 @@ h2{font-size:clamp(1.4rem,5vw,1.95rem);font-weight:600;margin-bottom:8px}
 .vlabel.r{right:9px;background:var(--signal);color:var(--ink);font-weight:500}
 
 .ailist{display:grid;gap:14px;margin-top:6px}
-@media(min-width:700px){.ailist{grid-template-columns:repeat(2,1fr)}}
+
 .aicard{border:1px solid #33503E;border-radius:3px;padding:16px}
 .aicard h3{font-size:.98rem;font-weight:600;margin-bottom:7px;color:var(--signal)}
 .aicard p{font-size:.88rem;color:#C6D2CA}
@@ -346,12 +347,8 @@ footer{padding:52px 0 70px}
 
     <div class="ailist">
       <div class="aicard rev">
-        <h3>Reporting &amp; trackers</h3>
-        <p>A multi-sheet Excel system with dashboard and automated summaries, plus a Notion workspace, built from scratch to run my own projects and planning.</p>
-      </div>
-      <div class="aicard rev">
-        <h3>Workflow automation</h3>
-        <p>Mapping repetitive admin, then rebuilding it with AI tools so it runs in minutes instead of hours.</p>
+        <h3>Still learning</h3>
+        <p>Completing a professional course in AI and digital marketing, and I apply each part to something real rather than leaving it as theory. Currently working through workflow automation.</p>
       </div>
     </div>
   </div>
